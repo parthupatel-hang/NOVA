@@ -1,0 +1,9 @@
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+mss==10.1.0
+PyAutoGUI==0.9.54
+PyGetWindow==0.0.9
+pywin32==311; platform_system == "Windows"
+
+Pillow>=9.2.0,<13
+pyperclip==1.9.0
