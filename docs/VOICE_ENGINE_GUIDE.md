@@ -1,6 +1,6 @@
 # NOVA Voice Engine (Browser Voice Mode)
 
-> **Historical note:** this describes the earlier browser voice mode. Gemini Live voice was added later; see [NOVA_MARK_LVIII_INTEGRATION.md](NOVA_MARK_LVIII_INTEGRATION.md).
+> **Historical note:** this describes the earlier browser voice mode. Gemini Live voice was added later; see [FEATURE_STATUS.md](FEATURE_STATUS.md).
 
 This update adds a browser-based, continuous turn-taking voice conversation to the existing NOVA application. Existing authentication, Gemini chat, chat history, personal memory, tasks, database models, and backend APIs are left unchanged.
 

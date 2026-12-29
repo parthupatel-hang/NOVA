@@ -120,11 +120,6 @@ If a real credential has ever been committed to a public repository, deleting th
 - [Frontend](frontend/README.md)
 - [Feature status](docs/FEATURE_STATUS.md)
 - [Roadmap](docs/HUMAN_INTELLIGENCE_ROADMAP.md)
-- [MARK LVIII reference map](docs/MARK_LVIII_REFERENCE_MAP.md)
-
-## Acknowledgements
-
-Some architectural ideas are adapted from MARK LVIII (CC BY-NC 4.0). See the [reference map](docs/MARK_LVIII_REFERENCE_MAP.md).
 
 ## License
 

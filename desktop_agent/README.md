@@ -33,4 +33,4 @@ NOVA does not attach to or read the signed-in user's personal Chrome profile. It
 
 ## Current limitations
 
-This connected release is a first integrated capability layer, not complete feature parity with MARK LVIII. It does not yet contain an always-on NOVA wake-word engine, generalized screen-to-coordinate autonomous agent, full file CRUD/document-processing suite, coding agent, background multi-agent research workers, proactive scheduler/routines, face/gesture recognition, game updater, phone dashboard, or a full approval/undo UI for all desktop actions. Windows runtime behavior and Gemini Live account access must be tested on the user's PC.
+This connected release is a first integrated capability layer. It does not yet contain an always-on NOVA wake-word engine, generalized screen-to-coordinate autonomous agent, full file CRUD/document-processing suite, coding agent, background multi-agent research workers, proactive scheduler/routines, face/gesture recognition, game updater, phone dashboard, or a full approval/undo UI for all desktop actions. Windows runtime behavior and Gemini Live account access must be tested on the user's PC.
